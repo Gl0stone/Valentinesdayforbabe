@@ -1,0 +1,190 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ffe4ec, #fadadd);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Inter', sans-serif;
+}
+
+
+/* Photos */
+/* Photo scatter */
+.photos {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.photo {
+  position: absolute;
+  width: 110px;
+  height: 150px;              /* fixed frame */
+  background: white;
+  padding: 6px;
+  border-radius: 14px;
+  box-shadow: 0 14px 35px rgba(0,0,0,0.18);
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;          /* 👈 fixes landscape/portrait */
+  border-radius: 10px;
+}
+
+/* SCATTERED POSITIONS + TILTS */
+.photo:nth-child(1) {
+  top: 60px;
+  left: 80px;
+  transform: rotate(-8deg);
+}
+
+.photo:nth-child(2) {
+  top: 140px;
+  right: 120px;
+  transform: rotate(6deg);
+}
+
+.photo:nth-child(3) {
+  bottom: 140px;
+  left: 120px;
+  transform: rotate(4deg);
+}
+
+.photo:nth-child(4) {
+  bottom: 80px;
+  right: 160px;
+  transform: rotate(-7deg);
+}
+
+.photo:nth-child(5) {
+  top: 50%;
+  left: 40px;
+  transform: rotate(-12deg);
+}
+
+.photo:nth-child(6) {
+  top: 55%;
+  right: 60px;
+  transform: rotate(10deg);
+}
+
+.photo:nth-child(7) {
+  top: 32%;
+  right: 260px;
+  transform: rotate(-3deg);
+}
+
+
+.photos img {
+  width: 110px;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  background: white;
+  padding: 6px;
+  border-radius: 12px;
+  box-shadow: 0 10px 24px rgba(0,0,0,0.15);
+}
+
+/* Card */
+.card {
+  background: white;
+  padding: 60px 70px;
+  border-radius: 26px;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.1);
+  text-align: center;
+  min-width: 420px;
+  z-index: 2;
+}
+
+.title {
+  font-family: 'Sacramento', cursive;
+  font-size: 56px;
+  margin-bottom: 36px;
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+}
+
+button {
+  border: none;
+  border-radius: 999px;
+  padding: 14px 34px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+#yes {
+  background: #ff4d6d;
+  color: white;
+  font-size: 20px;
+}
+
+#no {
+  background: #f1f1f1;
+  color: #555;
+}
+
+#yes:hover {
+  transform: translateY(-2px);
+}
+
+.hint {
+  margin-top: 22px;
+  font-size: 13px;
+  opacity: 0.5;
+}
+
+/* Popup */
+.popup {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+.popup-box {
+  background: white;
+  padding: 28px 36px;
+  border-radius: 22px;
+  text-align: center;
+}
+
+.popup-box p {
+  font-size: 18px;
+  margin-bottom: 18px;
+}
+
+.popup-box button {
+  background: #ff4d6d;
+  color: white;
+  padding: 10px 28px;
+  border-radius: 999px;
+  border: none;
+}
+
+.hidden {
+  display: none;
+}
+
+/* YES page handwriting */
+.handwritten {
+  font-family: 'Caveat', cursive;
+  font-size: 24px;
+  line-height: 1.6;
+}
